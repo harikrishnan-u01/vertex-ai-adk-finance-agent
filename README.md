@@ -4,6 +4,8 @@
 
 A multi-agent AI app built with [Google ADK](https://google.github.io/adk-docs/) (v2.2.0) that routes finance questions to specialist sub-agents and synthesizes results into a plain-language summary. Deployable to **Vertex AI Agent Engine** (Google Agent Platform) with a single command.
 
+> **Read the full write-up:** [I Built a Multi-Agent AI System on Google's Agentic Platform — Here's Everything I Learned](https://www.linkedin.com/pulse/i-built-multi-agent-ai-system-googles-agentic-platform-nair-dbmmc)
+
 ## Architecture
 
 ```
