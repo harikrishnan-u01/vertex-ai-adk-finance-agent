@@ -1,3 +1,5 @@
+![Personal Finance Research Assistant](Gemini_Generated_Image_tzank9tzank9tzan.png)
+
 # Personal Finance Research Assistant
 
 A multi-agent AI app built with [Google ADK](https://google.github.io/adk-docs/) (v2.2.0) that routes finance questions to specialist sub-agents and synthesizes results into a plain-language summary. Deployable to **Vertex AI Agent Engine** (Google Agent Platform) with a single command.
