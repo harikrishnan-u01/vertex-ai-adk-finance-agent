@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Environment variables (contains API keys)
+finance_advisor/.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ADK session storage
+.adk/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
